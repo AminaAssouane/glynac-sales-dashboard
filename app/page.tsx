@@ -1,5 +1,6 @@
 "use client";
 
+import RevenueBarChart from "@/components/charts/revenue-bar-chart";
 import { useEffect, useState } from "react";
 import {
   ResponsiveContainer,
@@ -194,27 +195,8 @@ export default function Home() {
               </div>
               <span className="chart-tag">Bar chart</span>
             </div>
-
             <div className="chart-container">
-              <ResponsiveContainer width="100%" height="100%">
-                <BarChart data={sales.monthlySales}>
-                  <CartesianGrid
-                    strokeDasharray="3 3"
-                    vertical={false}
-                    stroke="#e9edf5"
-                  />
-                  <XAxis dataKey="month" axisLine={false} tickLine={false} />
-                  <YAxis
-                    axisLine={false}
-                    tickLine={false}
-                    tickFormatter={(value) => `${(value / 1000).toFixed(0)}k`}
-                  />
-                  <Tooltip
-                    formatter={(value) => formatRevenue(Number(value))}
-                  />
-                  <Bar dataKey="revenue" fill="#6366f1" radius={[5, 5, 0, 0]} />
-                </BarChart>
-              </ResponsiveContainer>
+              <RevenueBarChart data={sales.monthlySales} />
             </div>
           </article>
 
