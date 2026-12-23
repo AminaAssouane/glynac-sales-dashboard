@@ -3,22 +3,7 @@
 import { useEffect, useState } from "react";
 import RevenueBarChart from "@/components/charts/revenue-bar-chart";
 import RevenueLineChart from "@/components/charts/revenue-line-chart";
-
-import {
-  ResponsiveContainer,
-  BarChart,
-  Bar,
-  LineChart,
-  Line,
-  PieChart,
-  Pie,
-  Cell,
-  XAxis,
-  YAxis,
-  CartesianGrid,
-  Tooltip,
-  Legend,
-} from "recharts";
+import CategoryPieChart from "@/components/charts/category-pie-chart";
 
 type MonthlySales = {
   month: string;
@@ -226,31 +211,7 @@ export default function Home() {
             </div>
 
             <div className="pie-container">
-              <ResponsiveContainer width="100%" height="100%">
-                <PieChart>
-                  <Pie
-                    data={sales.categorySales}
-                    dataKey="revenue"
-                    nameKey="category"
-                    cx="50%"
-                    cy="50%"
-                    innerRadius={65}
-                    outerRadius={105}
-                    paddingAngle={3}
-                  >
-                    {sales.categorySales.map((entry, index) => (
-                      <Cell
-                        key={entry.category}
-                        fill={COLORS[index % COLORS.length]}
-                      />
-                    ))}
-                  </Pie>
-                  <Tooltip
-                    formatter={(value) => formatRevenue(Number(value))}
-                  />
-                  <Legend verticalAlign="bottom" height={36} />
-                </PieChart>
-              </ResponsiveContainer>
+              <CategoryPieChart data={sales.categorySales} />
             </div>
           </article>
 
