@@ -1,0 +1,305 @@
+{
+  "2022": {
+    "monthlySales": [
+      {
+        "month": "Jan",
+        "revenue": 10719.36,
+        "unitsSold": 2095,
+        "records": 156
+      },
+      {
+        "month": "Feb",
+        "revenue": 29181.55,
+        "unitsSold": 5647,
+        "records": 424
+      },
+      {
+        "month": "Mar",
+        "revenue": 86890.92,
+        "unitsSold": 16353,
+        "records": 871
+      },
+      {
+        "month": "Apr",
+        "revenue": 178015.88,
+        "unitsSold": 33688,
+        "records": 1533
+      },
+      {
+        "month": "May",
+        "revenue": 273859.61,
+        "unitsSold": 53165,
+        "records": 2271
+      },
+      {
+        "month": "Jun",
+        "revenue": 332079.35,
+        "unitsSold": 63404,
+        "records": 2466
+      },
+      {
+        "month": "Jul",
+        "revenue": 379645.34,
+        "unitsSold": 72471,
+        "records": 2787
+      },
+      {
+        "month": "Aug",
+        "revenue": 367004.5,
+        "unitsSold": 69717,
+        "records": 3084
+      },
+      {
+        "month": "Sep",
+        "revenue": 341473.15,
+        "unitsSold": 64527,
+        "records": 3143
+      },
+      {
+        "month": "Oct",
+        "revenue": 356889.53,
+        "unitsSold": 68549,
+        "records": 3759
+      },
+      {
+        "month": "Nov",
+        "revenue": 376476.67,
+        "unitsSold": 72095,
+        "records": 4047
+      },
+      {
+        "month": "Dec",
+        "revenue": 434725.65,
+        "unitsSold": 83234,
+        "records": 4707
+      }
+    ],
+    "categorySales": [
+      {
+        "category": "Milk",
+        "revenue": 760217.2
+      },
+      {
+        "category": "Yogurt",
+        "revenue": 1517019.29
+      },
+      {
+        "category": "ReadyMeal",
+        "revenue": 640350.45
+      },
+      {
+        "category": "Juice",
+        "revenue": 142123.45
+      },
+      {
+        "category": "SnackBar",
+        "revenue": 107251.12
+      }
+    ],
+    "totalRevenue": 3166961.51,
+    "totalUnits": 604945,
+    "totalRecords": 29248
+  },
+  "2023": {
+    "monthlySales": [
+      {
+        "month": "Jan",
+        "revenue": 506891.58,
+        "unitsSold": 96992,
+        "records": 5003
+      },
+      {
+        "month": "Feb",
+        "revenue": 556720.23,
+        "unitsSold": 105141,
+        "records": 4834
+      },
+      {
+        "month": "Mar",
+        "revenue": 672868.76,
+        "unitsSold": 128790,
+        "records": 5554
+      },
+      {
+        "month": "Apr",
+        "revenue": 740821.12,
+        "unitsSold": 140087,
+        "records": 6125
+      },
+      {
+        "month": "May",
+        "revenue": 813925.27,
+        "unitsSold": 155381,
+        "records": 6912
+      },
+      {
+        "month": "Jun",
+        "revenue": 853630.03,
+        "unitsSold": 161871,
+        "records": 6863
+      },
+      {
+        "month": "Jul",
+        "revenue": 891713.45,
+        "unitsSold": 170658,
+        "records": 7140
+      },
+      {
+        "month": "Aug",
+        "revenue": 801250.06,
+        "unitsSold": 154262,
+        "records": 7174
+      },
+      {
+        "month": "Sep",
+        "revenue": 693681.02,
+        "unitsSold": 131544,
+        "records": 6871
+      },
+      {
+        "month": "Oct",
+        "revenue": 670892.14,
+        "unitsSold": 126843,
+        "records": 7135
+      },
+      {
+        "month": "Nov",
+        "revenue": 615084.54,
+        "unitsSold": 116383,
+        "records": 6864
+      },
+      {
+        "month": "Dec",
+        "revenue": 618775.36,
+        "unitsSold": 117056,
+        "records": 7074
+      }
+    ],
+    "categorySales": [
+      {
+        "category": "Yogurt",
+        "revenue": 3325190.7
+      },
+      {
+        "category": "ReadyMeal",
+        "revenue": 1509342.07
+      },
+      {
+        "category": "Milk",
+        "revenue": 1674337.6
+      },
+      {
+        "category": "SnackBar",
+        "revenue": 1656255.21
+      },
+      {
+        "category": "Juice",
+        "revenue": 271127.98
+      }
+    ],
+    "totalRevenue": 8436253.56,
+    "totalUnits": 1605008,
+    "totalRecords": 77549
+  },
+  "2024": {
+    "monthlySales": [
+      {
+        "month": "Jan",
+        "revenue": 646163.89,
+        "unitsSold": 122689,
+        "records": 7161
+      },
+      {
+        "month": "Feb",
+        "revenue": 654910.69,
+        "unitsSold": 125124,
+        "records": 6638
+      },
+      {
+        "month": "Mar",
+        "revenue": 764841.08,
+        "unitsSold": 145518,
+        "records": 7118
+      },
+      {
+        "month": "Apr",
+        "revenue": 756735.03,
+        "unitsSold": 144487,
+        "records": 6848
+      },
+      {
+        "month": "May",
+        "revenue": 801771.83,
+        "unitsSold": 151938,
+        "records": 7046
+      },
+      {
+        "month": "Jun",
+        "revenue": 767453.63,
+        "unitsSold": 146716,
+        "records": 6862
+      },
+      {
+        "month": "Jul",
+        "revenue": 800958.64,
+        "unitsSold": 152320,
+        "records": 7202
+      },
+      {
+        "month": "Aug",
+        "revenue": 717622.37,
+        "unitsSold": 137328,
+        "records": 7049
+      },
+      {
+        "month": "Sep",
+        "revenue": 632673.37,
+        "unitsSold": 120951,
+        "records": 6940
+      },
+      {
+        "month": "Oct",
+        "revenue": 621965.83,
+        "unitsSold": 118405,
+        "records": 7122
+      },
+      {
+        "month": "Nov",
+        "revenue": 580525.33,
+        "unitsSold": 110406,
+        "records": 6866
+      },
+      {
+        "month": "Dec",
+        "revenue": 602463.82,
+        "unitsSold": 113989,
+        "records": 7108
+      }
+    ],
+    "categorySales": [
+      {
+        "category": "Yogurt",
+        "revenue": 3383983.32
+      },
+      {
+        "category": "Milk",
+        "revenue": 1660820.62
+      },
+      {
+        "category": "ReadyMeal",
+        "revenue": 1426636.5
+      },
+      {
+        "category": "SnackBar",
+        "revenue": 1637619.23
+      },
+      {
+        "category": "Juice",
+        "revenue": 239025.84
+      }
+    ],
+    "totalRevenue": 8348085.51,
+    "totalUnits": 1589871,
+    "totalRecords": 83960
+  }
+}
