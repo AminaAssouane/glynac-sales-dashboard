@@ -4,6 +4,8 @@ An interactive sales analytics dashboard built with **Next.js 15, React, TypeScr
 
 The application visualizes FMCG (Fast-Moving Consumer Goods) sales data from 2022 to 2024, allowing users to explore annual revenue, monthly sales trends, and product category performance through interactive charts and KPI metrics.
 
+Live URL : https://glynac-sales-dashboard.vercel.app/
+
 ## Features
 
 - **Sales Overview:** KPI cards displaying total revenue, units sold, total sales records, and average monthly revenue.
