@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Glynac Sales Analytics Dashboard
+
+An interactive sales analytics dashboard built with Next.js, TypeScript, React, and Recharts. The dashboard visualizes FMCG sales data from 2022 to 2024, providing insights into revenue, sales volume, and product category performance.
+
+## Features
+
+- **Sales overview:** KPI cards displaying total revenue, units sold, number of sales records, and average monthly revenue.
+- **Monthly revenue analysis:** Bar chart showing monthly revenue for the selected year.
+- **Revenue trends:** Line chart visualizing revenue progression throughout the year.
+- **Category distribution:** Pie chart showing revenue contributions by product category.
+- **Category breakdown:** Detailed revenue percentages for each product category.
+- **Year filtering:** Switch between 2022, 2023, and 2024 to explore yearly performance.
+- **Responsive design:** Dashboard adapts to different screen sizes.
+
+## Tech Stack
+
+- Next.js 15 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- Recharts
+- Node.js
+- csv-parse
+
+## Data Processing
+
+The project uses the FMCG sales dataset covering 2022–2024.
+
+A data-processing module reads the original CSV file and aggregates the sales records by year, month, and product category.
+
+Revenue is calculated using:
+
+`Revenue = Unit Price × Units Sold`
+
+The processing script generates a JSON file containing:
+
+- Monthly revenue, units sold, and record counts.
+- Revenue totals by product category.
+- Total annual revenue.
+- Total annual units sold.
+- Total annual sales records.
+
+The generated data is stored in `public/sales-data.json` and consumed by the dashboard.
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/AminaAssouane/glynac-sales-dashboard.git
+cd glynac-sales-dashboard
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+### Generate Sales Data
+
+Run the data-processing script:
+
+```bash
+npm run generate:data
+```
+
+This reads the CSV dataset from the `data/` directory and generates `public/sales-data.json`.
+
+### Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+glynac-sales-dashboard/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── data/
+│   └── FMCG_2022_2024.csv
+├── lib/
+│   └── sales-data.ts
+├── public/
+│   └── sales-data.json
+├── scripts/
+│   └── generate-sales-data.ts
+├── package.json
+└── README.md
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Developed by Amina Assouane as part of the Glynac AI internship assessment.
